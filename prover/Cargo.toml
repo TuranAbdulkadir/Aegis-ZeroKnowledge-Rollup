@@ -1,0 +1,9 @@
+[package]
+name = "aegis_prover"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Simulated dependencies for zk-SNARKs and elliptic curve cryptography
+sha2 = "0.10"
+hex = "0.4"

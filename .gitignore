@@ -1,0 +1,5 @@
+prover/target/
+prover/Cargo.lock
+.vscode/
+.idea/
+.DS_Store
